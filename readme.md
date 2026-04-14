@@ -1,4 +1,4 @@
-# 🚀 System Architect in Training | [Your Name]
+# 🚀 System Architect in Training | Aditya
 
 ## 👨‍💻 Technical Overview
 I am a Full-Stack Developer and Systems Enthusiast focused on **optimizing algorithm efficiency** and **architecting scalable solutions**. My workflow is driven by **Agile methodologies** and a deep-dive approach into **low-level systems** and **cloud-native integration**.
@@ -33,5 +33,5 @@ I am a Full-Stack Developer and Systems Enthusiast focused on **optimizing algor
 - 🔭 **Current Project:** Refactoring legacy codebases for improved latency.
 - ⚡ **Optimization Goal:** Reducing O(n^2) operations to O(n log n).
 - 💬 **Ask me about:** Why I prefer static typing over dynamic for enterprise-scale deployments.
-- 📫 **Ping the Server:** [Your Email/Link]
+  
 
